@@ -1,0 +1,350 @@
+html,body{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(235, 239, 243);
+}
+.navigation{
+    width: 90%;
+    height: 12vh;
+    /* background-color: rgb(236, 60, 60); */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+nav li{
+    margin: 16px;
+    font-weight:600;
+    list-style: none;
+}
+nav img{
+    width: 16%;
+}
+nav button{
+    background-color: black;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+nav a{
+    display: none;
+}
+/* banner part start */
+.banner{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.innerbanner{
+    width: 80%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.innerbanner1{
+    width: 50%;
+}
+.innerbanner2{
+    width: 50%;
+}
+.innerbanner2 img{
+    width: 100%;
+}
+.innerbanner1 h1{
+    font-size: 40px;
+    font-weight:900;
+}
+.innerbanner1 p{
+    font-weight:600;
+    padding: 10px 0px;
+}
+.innerbanner1 button{
+    padding: 8px 15px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+.unique{
+    background-color: rgb(244, 228, 6);
+}
+
+/* hm part start */
+.hm-container{
+    width: 100%;
+    height: 16vh;
+    background-color: rgb(244, 228, 6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hm-container-1{
+    width: 80%;
+    height: 16vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hm-container-1 img{
+    width: 80%;
+    padding: 15px;
+}
+
+/*  new arrivals part start */
+.new_container{
+    width: 100%;
+    height:15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.new_container1{
+    width: 80%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    
+}
+.new_container1 h1{
+    font-size: 22px;
+    font-weight: bolder;
+    background-image: url("images/Vector\ 8.png");
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: right bottom;
+}
+
+.arival_container{
+    width: 100%;
+    /* height: 65vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: brown; */
+}
+.arival_container1{
+    width: 80%;
+    /* height: 50vh; */
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.arival_container2{
+    width: 20%;
+    /* height: 50vh; */
+    margin: auto;
+    /* background-color: blueviolet; */
+}
+.arival_container2 h4{
+    text-align: center;
+    /* margin:10px; */
+}
+.arival_container1 img{
+    width: 100%;
+    /* height: 50vh; */
+    
+}
+
+/* payday part start- */
+.payday_container{
+    width: 100%;
+    height: 90vh;
+    background-color: rgb(244, 228, 6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.payday_container1{
+    width: 80%;
+    height: 90vh;
+    background-color: rgb(244, 228, 6);
+    display: flex;
+    align-items: center;
+    /* justify-content:space-between; */
+    justify-content: center;
+    gap: 100px;
+}
+.payday_container1 img{
+    width: 100%;
+    height: 75vh;
+    /* padding-top: 6px */
+}
+#payday{
+    background-color: white;
+    padding: 1px 20px;
+}
+.payday_container2 h1{
+    font-weight: 900;
+    font-size: 50px;
+}
+.payday_container2 p{
+    font-size: 20px;
+    font-weight: bold;
+}
+.payday_container2 button{
+    padding: 8px 10px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    
+}
+#term{
+    font-weight: 400;
+}
+.oooo{
+    /* background-color: green; */
+}
+
+/* young part start */
+.young_container{
+    width: 100%;
+    /* height: 60vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: green; */
+}
+.young_container1{
+    width: 80%;
+    /* height: 60vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: aqua; */
+    
+}
+.young_container2{
+    width: 40%;
+    /* height: 40vh; */
+    /* background-color: blueviolet; */
+    margin: auto;
+}
+.young_container2 img{
+    width: 100%;
+    /* height: 50vh; */
+}
+
+/* download part start  */
+.download_container{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.download_container1{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.download_container2{
+    width: 40%;
+}
+/* .download_container2 img{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+} */
+#mobileimg{
+    width: 100%;
+    height: 80vh;
+}
+.main_apple{
+    display: flex;
+     gap: 15px;
+}
+.download_container2 h1{
+    font-weight: 900;
+    font-size: 30px;
+}
+.download_container2 p{
+   padding: 15px 0px;
+}
+.join_container{
+    width: 100%;
+    height: 50vh;
+   background-color: rgb(243, 226, 2);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: white;
+   text-align: center;
+}
+.join_container h1{
+    font-size: 40px;
+    text-align: center;
+    font-weight: 900;
+}
+input{
+    padding: 5px 20px;
+    border-radius: 5px;
+    color: black;
+    font-size: 16px;
+}
+.join_container button{
+    background-color: black;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+.join_container p{
+    padding: 10px;
+}
+.foote_container{
+    width: 100%;
+    height: 40vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foote_container1{
+    width: 80%;
+    height: 40vh;
+    background-color:black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.foote_container2{
+    width:20%;
+    height: 40vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foote_container2 h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+.foote_container2 li{
+    list-style: none;
+    line-height: 30px;
+}
+/* .shivam{
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    padding: 6px;
+} */

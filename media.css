@@ -1,0 +1,223 @@
+@media only screen and (max-width:840px) {
+    nav li {
+        margin: 10px;
+        font-weight: 600;
+        font-size: 12px;
+    }
+
+    nav button {
+        padding: 4px 10px;
+        font-size: 11px;
+    }
+
+    nav img {
+        width: 20%;
+    }
+
+    .innerbanner1 h1 {
+        font-size: 25px;
+        font-weight: 900;
+    }
+
+    .innerbanner1 p {
+        font-size: 12px;
+        font-weight: 900;
+    }
+
+    .innerbanner1 button {
+        font-size: 10px;
+    }
+
+    .hm-container-1 img {
+        width: 80%;
+        padding: 0px;
+    }
+
+    .hm-container {
+        height: 8vh;
+    }
+    .payday_container1 img{
+    height: 40vh;
+    /* padding-top: 6px */
+}
+.payday_container2 h1{
+    font-weight: 900;
+    font-size: 35px;
+}
+.payday_container2 p{
+    font-size: 15px;
+    font-weight: bold;
+}
+.payday_container{
+    
+    height: 65vh;
+   
+}
+.payday_container1{
+    
+    height: 65vh;
+   
+}
+#mobileimg{
+    width: 100%;
+    height: 50vh;
+}
+.download_container2 h1{
+    font-weight: 900;
+    font-size: 20px;
+}
+    /* .new_container{
+    height: 8vh;
+} */
+    /* .arival_container{
+    height: 25vh;
+   
+}
+.arival_container1{
+    height: 20vh;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+} */
+
+}
+
+@media only screen and (max-width:640px) {
+    nav ul {
+        display: none;
+    }
+
+    nav a {
+        display: block;
+        font-size: 22px;
+    }
+
+    nav img {
+        width: 40%;
+    }
+
+    .innerbanner {
+
+        display: block;
+    }
+
+    .innerbanner1 {
+        width: 100%;
+        margin: 30px;
+    }
+
+    .innerbanner2 {
+        width: 100%;
+    }
+
+    .innerbanner1 h1 {
+        font-size: 40px;
+        font-weight: 900;
+    }
+
+    .innerbanner1 p {
+        font-size: 15px;
+        font-weight: 900;
+    }
+
+    .innerbanner1 button {
+
+        font-size: 13px;
+    }
+
+    .arival_container1 {
+        display: block;
+    }
+
+    .arival_container2 {
+        width: 100%;
+        height: 70vh;
+    }
+
+    .arival_container2 h4 {
+        /* font-size: 22px; */
+    }
+
+    .arival_container1 img {
+        width: 100%;
+        /* height: 10vh; */
+
+    }
+    .payday_container{
+    width: 100%;
+    height: 90vh;
+    
+   
+}
+.payday_container1{
+    display: block;
+    text-align: center;
+    height: 90vh;
+}
+.payday_container2{
+    margin: 15px;
+}
+.young_container1{
+    display: block;
+}
+.young_container2{
+    width: 100%;
+}
+
+.download_container1{
+    display: block;
+    
+}
+.download_container2{
+    width: 100%;
+}
+#mobileimg{
+    width: 100%;
+    height: 70vh;
+}
+.apple img{
+    width: 100%;
+}
+.join_container h1{
+    font-size: 20px;
+}
+.join_container p{
+    font-size: 12px;
+}
+.join_container{
+    height: 30vh;
+  
+}
+.foote_container{
+    width: 100%;
+    /* height: 100vh; */
+   
+}
+.foote_container1{
+    width: 100%;
+    height: 40vh;
+    display: block;
+}
+.foote_container2{
+    /* width:20%; */
+    
+}
+.foote_container2{
+    width:100%;
+    display: block;
+    height: 22vh;
+    text-align: center;
+ 
+}
+.foote_container2 h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+.foote_container2 li{
+    list-style: none;
+    line-height: 30px;
+}
+
+}
